@@ -77,3 +77,16 @@ a{color:var(--navy)}
 .knight { margin: 26px 0 6px; }
 .knight img { width: 100%; height: auto; display: block; border: 1px solid #24405e; border-radius: 10px; }
 .knight figcaption { color: #9fb4c8; font-size: 14px; margin-top: 8px; text-align: center; }
+
+/* Free check request form (free-check.html). */
+.check-form{max-width:640px;margin-top:22px}
+.check-form .field{margin-bottom:18px}
+.check-form label{display:block;font-weight:bold;margin-bottom:6px}
+.check-form input[type="text"],.check-form input[type="email"],.check-form input[type="url"],.check-form textarea{
+  width:100%;padding:11px 12px;border:1px solid var(--line);background:#fff;
+  font:inherit;color:var(--ink)}
+.check-form input:focus,.check-form textarea:focus{outline:2px solid var(--accent);outline-offset:1px}
+.check-form .check-field{display:flex;gap:10px;align-items:flex-start}
+.check-form .check-field input{margin-top:6px;width:18px;height:18px;flex:none}
+.check-form .check-field label{font-weight:normal;margin-bottom:0}
+.check-form button.btn{font:inherit}
