@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Free Website Security Check — General Shield, by General Federal Industries</title>
-<meta name="description" content="Request a free, non-intrusive security check of your own business website from General Shield: a light look at the public signals anyone can see — HTTPS, security headers, and basic exposure — with your written permission first.">
+<meta name="description" content="Run a free, instant, non-intrusive security check of your own business website from General Shield: public signals only — HTTPS, security headers, and email protection basics — with your permission first, results right on this page.">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://gfi-shield-free-check.jeffpruden288.workers.dev; object-src 'none'; base-uri 'self'; form-action 'self'">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -34,12 +34,46 @@
 
 <div class="wrap hero">
   <h1>Free Website Security Check</h1>
-  <p>Want to know what the internet can already see about your business website? Ask us for a free check. We take a light, non-intrusive look at the public signals — the same things any stranger's browser can see — and email you a short note in plain English about what we found.</p>
+  <p>Want to know what the internet can already see about your business website? Run the free check right here — <strong>$0, instant, results on this page in plain English</strong>. It takes a light, non-intrusive look at the public signals, the same things any stranger's browser can see.</p>
   <div class="law">
     <h3>Your permission comes first</h3>
-    <p>We only check a website when the owner asks us to, in writing. The form below includes that permission. <strong>No permission, no check, ever.</strong></p>
+    <p>We only check a website when its owner — or someone the owner authorized — asks us to. The form below includes that permission, and the check will not run without it. <strong>No permission, no check, ever.</strong></p>
   </div>
 </div>
+
+<section class="wrap" id="request">
+  <h2>Run Your Free Check Now — $0</h2>
+  <p class="lead">Fill in the form, confirm the site is yours to check, and press the button. Your results appear right here in a few seconds, in plain English, with what to fix first. Public signals only — no password or login testing, no trying to break in.</p>
+
+  <form id="shield-check-form" class="check-form">
+    <div class="field">
+      <label for="businessName">Business name</label>
+      <input type="text" id="businessName" name="businessName" autocomplete="organization" maxlength="120" required>
+    </div>
+    <div class="field">
+      <label for="contactName">Your name</label>
+      <input type="text" id="contactName" name="contactName" autocomplete="name" maxlength="80" required>
+    </div>
+    <div class="field">
+      <label for="contactEmail">Your email</label>
+      <input type="email" id="contactEmail" name="contactEmail" autocomplete="email" maxlength="254" required>
+    </div>
+    <div class="field">
+      <label for="website">Website to check (like yourbusiness.com)</label>
+      <input type="text" id="website" name="website" inputmode="url" autocomplete="url" placeholder="https://yourbusiness.com" maxlength="512" required>
+    </div>
+    <div class="field check-field">
+      <input type="checkbox" id="permissionAttestation" name="permissionAttestation" required>
+      <label for="permissionAttestation">I own this website or I am authorized by its owner to request this check, and I give General Shield permission to run a public-signals-only check on it.</label>
+    </div>
+    <p class="mt14"><button type="submit" class="btn">Run my free check &rarr;</button></p>
+    <p class="mt14">We keep what you send here so we can follow up about your results. No spam, and the free check costs $0 — the price is the price.</p>
+  </form>
+
+  <div id="shield-check-result" aria-live="polite"></div>
+
+  <p class="mt20">Prefer email, or is JavaScript off? Email us at <a href="mailto:jeffprudengficompany@gmail.com?subject=Free%20Shield%20Check%20Request">jeffprudengficompany@gmail.com</a> with the subject &ldquo;Free Shield Check Request&rdquo; and tell us your business name, your name, and the website you own or are authorized to have checked.</p>
+</section>
 
 <section class="wrap" id="what">
   <h2>What the Free Check Looks At</h2>
@@ -53,41 +87,6 @@
   <p class="mt20"><strong>What it is not:</strong> the free check is not the full Deep Scan. It does not test passwords or logins, it does not look behind your door, and it does not try to break in. It is a light look at public signals only — a good place to start, stated plainly.</p>
 </section>
 
-<section class="wrap" id="request">
-  <h2>Request Your Free Check</h2>
-  <p class="lead">Fill in the form and press the button. The button opens your own email program with everything filled in, addressed to us — just press send there. Nothing is sent until you do.</p>
-
-  <form id="check-form" class="check-form">
-    <div class="field">
-      <label for="business">Business name</label>
-      <input type="text" id="business" name="business" autocomplete="organization" required>
-    </div>
-    <div class="field">
-      <label for="contact-name">Your name</label>
-      <input type="text" id="contact-name" name="contact-name" autocomplete="name" required>
-    </div>
-    <div class="field">
-      <label for="email">Your email</label>
-      <input type="email" id="email" name="email" autocomplete="email" required>
-    </div>
-    <div class="field">
-      <label for="website">Website to check (full address, like https://yourbusiness.com)</label>
-      <input type="url" id="website" name="website" placeholder="https://" required>
-    </div>
-    <div class="field">
-      <label for="notes">Anything we should know? (optional)</label>
-      <textarea id="notes" name="notes" rows="4"></textarea>
-    </div>
-    <div class="field check-field">
-      <input type="checkbox" id="authorize" name="authorize" required>
-      <label for="authorize">I confirm this is my website (or I have written permission to test it) and I authorize General Federal Industries to run a non-intrusive security check.</label>
-    </div>
-    <p class="mt14"><button type="submit" class="btn">Send my request &rarr;</button></p>
-    <p class="mt14" id="form-note">Pressing the button opens your email program with the request ready to send to <strong>jeffprudengficompany@gmail.com</strong>.</p>
-  </form>
-
-  <p class="mt20">No email program on this device? Just email us yourself at <a href="mailto:jeffprudengficompany@gmail.com?subject=Free%20Shield%20Check%20Request">jeffprudengficompany@gmail.com</a> with the subject &ldquo;Free Shield Check Request&rdquo; and tell us your business name, your name, and the website you want checked.</p>
-</section>
 
 <section class="wrap" id="next">
   <h2>Want the Full Picture?</h2>

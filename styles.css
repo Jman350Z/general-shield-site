@@ -90,3 +90,33 @@ a{color:var(--navy)}
 .check-form .check-field input{margin-top:6px;width:18px;height:18px;flex:none}
 .check-form .check-field label{font-weight:normal;margin-bottom:0}
 .check-form button.btn{font:inherit}
+
+/* Instant free-check results (free-check.js renders API data with textContent). */
+#shield-check-result{max-width:760px;margin-top:26px}
+#shield-check-result:empty{margin-top:0}
+#shield-check-result h3{font-size:1.2rem;color:var(--navy);margin-bottom:6px}
+#shield-check-result h4{font-size:1.05rem;margin:20px 0 8px}
+#shield-check-result ol{margin:0 0 6px 22px;max-width:46em}
+#shield-check-result ol li{padding:4px 0}
+.shield-check-meta{color:var(--slate);font-size:.95rem;overflow-wrap:anywhere}
+.shield-check-counts{font-weight:bold;margin-top:12px}
+ul.shield-check-list{list-style:none;margin-top:18px}
+ul.shield-check-list li{border:1px solid var(--line);border-left:6px solid var(--line);
+  background:var(--panel);padding:14px 16px;margin-bottom:12px}
+ul.shield-check-list p{margin-top:6px;color:var(--slate);max-width:none;overflow-wrap:anywhere}
+li.shield-check-pass{border-left-color:#1e6b34}
+li.shield-check-pass strong{color:#14522a}
+li.shield-check-warn{border-left-color:#9a6a00;background:#fdf8ec}
+li.shield-check-warn strong{color:#6e4c00}
+li.shield-check-fail{border-left-color:#a11f1f;background:#fdf1f1}
+li.shield-check-fail strong{color:#7d1414}
+li.shield-check-info{border-left-color:var(--navy)}
+li.shield-check-info strong{color:var(--navy)}
+.shield-check-evidence{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  font-size:.85rem;color:var(--ink)}
+.shield-check-limits{border:1px solid var(--accent);background:#fdf8ec;
+  padding:14px 16px;margin-top:20px;max-width:none}
+.shield-check-cta{margin-top:20px;max-width:none}
+.shield-check-error{border:1px solid #a11f1f;background:#fdf1f1;color:#7d1414;
+  padding:14px 16px;max-width:none}
+.check-form button.btn[disabled]{opacity:.6;cursor:wait}
