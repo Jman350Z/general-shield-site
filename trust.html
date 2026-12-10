@@ -89,26 +89,31 @@
     <li><strong>We do not claim a 24/7 security operations center.</strong> We are a small, named team running scheduled checks with same-day calls on critical findings. If that ever changes, this page will say so — after it is true, not before.</li>
     <li><strong>We display no certifications we do not hold.</strong> Industry certifications such as SOC 2 and ISO 27001 are earned through audits over months. We are a new firm and do not hold them yet, so no badges appear on this site. When one is earned, it will appear here with its date.</li>
     <li><strong>We never call a scan a penetration test.</strong> Our checks look from the outside and report. Penetration testing — a human actively trying to get in — is a different, deeper engagement that we do not sell today, and we will not dress our service up in its name.</li>
-    <li><strong>No borrowed logos, no invented clients.</strong> When clients let us tell their story, their names will appear here with their permission. Until then, our proof is below: our own grades.</li>
+    <li><strong>No borrowed logos, no invented clients.</strong> When clients let us tell their story, their names will appear here with their permission. Until then, our proof is below: our own house, dated.</li>
   </ul>
 </section>
 
 <section class="wrap" id="own-grades">
-  <h2>Our Own House, Graded in Public</h2>
-  <p class="lead">Before we offered this to anyone, we pointed the machine at ourselves — and published what it said.</p>
+  <h2>Our Own House, in Public</h2>
+  <p class="lead">Before we offered this to anyone, we pointed the machine at ourselves — and published what it said, with dates.</p>
   <div class="grid">
     <div class="card reveal">
-      <p class="grade">C &rarr; D</p>
-      <h3>Our own platform: GeneralOS</h3>
-      <p>Our CRM platform graded C on the first version of the engine. When the stronger second version learned to map open ports and services, it found more surface on our own house — and the grade dropped to D. Nobody here softened the number.</p>
+      <p class="grade">0</p>
+      <h3>Critical, High, or Medium findings — GeneralOS, December 8, 2026</h3>
+      <p>We ran a deep defensive scan of our own CRM platform, GeneralOS — its external surface, its dependencies and configuration, and its code. It came back with zero Critical, zero High, and zero Medium findings. Three hardening fixes from that scan were merged and verified live the same day: a 12-character password minimum everywhere, mobile cross-origin access pinned to exact named origins with no wildcards, and a production boot that refuses to start if its signing secret is ever set too short. A clean scan is a dated snapshot, not a promise — which is why we date it.</p>
     </div>
     <div class="card reveal">
-      <p class="grade">F</p>
-      <h3>Our own public website</h3>
-      <p>Our public company website scored lower still — an F — partly because its hosting platform does not let owners set the protections our scanner looks for. We say so plainly, because that is the job.</p>
+      <p class="grade">1,052</p>
+      <h3>Test cases aimed at our own scanner — the GS-1000 bug hunt</h3>
+      <p>Before trusting our machine on anyone's business, we attacked the machine itself: 1,052 distinct test cases, 1,051 passed and 1 designed refusal. The hunt found 12 real bugs in our own product — masking, parsing, and redirect-handling defects among them — and every one was fixed. A scanner that has never been tested is just an opinion with a logo.</p>
+    </div>
+    <div class="card reveal">
+      <p class="grade">Live</p>
+      <h3>This site's own hosting ceiling — found by us, then built past</h3>
+      <p>Our scanner flagged this very website: its original static host does not let owners set the security headers browsers rely on. So on December 10, 2026 we built and verified a header-capable serving layer for this site — content security policy, HTTPS enforcement (HSTS), clickjacking and content-type protection, referrer and permissions policies, all confirmed in the live response — while the public address finishes its move onto it. <a href="https://gfi-shield-site.jeffpruden288.workers.dev/">See the hardened version serving now &rarr;</a> That is the whole service in miniature: find it, say it plainly, fix it, prove it.</p>
     </div>
   </div>
-  <p class="mt20 lead">Our machine grades us harder as it gets smarter. It will do the same for you — honestly.</p>
+  <p class="mt20 lead">We used to publish letter grades for our own house here, and they did not flatter us. We retired them when they stopped being current. Dated findings and fixes are harder to fake than a letter.</p>
 </section>
 
 <section class="wrap" id="commitments">
@@ -118,7 +123,7 @@
     <li><strong>Your report is never marketing material.</strong> We will not sell it, share it, or quote from it without your separate written permission.</li>
     <li><strong>Working notes have a lifetime.</strong> Notes from a check are kept only for the period written into your engagement paperwork, then deleted — sooner if you ask.</li>
     <li><strong>Critical findings are called in the same day.</strong> Not buried in a report you might read next week.</li>
-    <li><strong>Our own results stay public.</strong> Our grades are on this site whether they flatter us or not — including when a stronger engine lowers them.</li>
+    <li><strong>Our own results stay public.</strong> Our own findings are on this site with their dates, whether they flatter us or not — and when a number stops being current, it comes down instead of selling for us.</li>
     <li><strong>This page stays current.</strong> If a commitment here stops being true, the page changes — before the next client signs, not after.</li>
   </ul>
   <p class="mt20"><a class="btn" href="index.html">Back to General Shield &rarr;</a></p>
